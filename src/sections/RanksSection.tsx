@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import Container from '../components/ui/Container';
 import SectionHeading from '../components/ui/SectionHeading';
-import FloatingStar from '../components/FloatingStar';
+import FloatingMark from '../components/FloatingMark';
 import { staggerContainer, useRevealVariants, viewportOnce } from '../lib/motion';
 import { RANKS } from '../data/ranks';
 
@@ -9,9 +9,9 @@ export default function RanksSection() {
   const fadeUp = useRevealVariants();
 
   return (
-    <section className="relative overflow-hidden border-t border-app-border/60 py-20 text-center sm:py-28">
-      <FloatingStar size={130} color="#c9920a" opacity={0.3} className="bottom-[8%] right-[6%]" drift={-170} />
-      <FloatingStar size={80} color="#defea4" opacity={0.3} className="left-[6%] top-[10%]" drift={200} />
+    <section className="relative overflow-hidden border-t border-app-border py-20 text-center sm:py-28">
+      <FloatingMark size={130} color="#00FE81" opacity={0.12} className="bottom-[8%] right-[6%]" drift={-170} />
+      <FloatingMark size={80} color="#00FE81" opacity={0.12} className="left-[6%] top-[10%]" drift={200} />
       <Container>
         <SectionHeading title="Escalá los rangos" accentWord="rangos" align="center" subtitle="¿En qué nivel estás realmente?" />
         <motion.div

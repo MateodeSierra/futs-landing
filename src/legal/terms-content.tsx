@@ -1,13 +1,13 @@
 import type { LegalSection } from './privacy-content';
 
-export const TERMS_UPDATED = '25 de junio de 2026';
+export const TERMS_UPDATED = '3 de noviembre de 2026';
 
 export const TERMS_SECTIONS: LegalSection[] = [
   {
     heading: '1. Cuenta y elegibilidad',
     body: (
       <ul>
-        <li>Debés tener al menos 13 años para usar FUTS.</li>
+        <li>Debés tener al menos 13 años para usar FULLBO.</li>
         <li>
           <strong>Una cuenta por persona.</strong> Está prohibido crear múltiples cuentas para manipular el sistema de rangos o
           evadir un ban.
@@ -52,7 +52,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
     body: (
       <ul>
         <li>El MMR se calcula automáticamente en base a resultados y calibración entre jugadores.</li>
-        <li>FUTS se reserva el derecho de corregir el MMR de cuentas que hayan obtenido puntos de forma fraudulenta.</li>
+        <li>FULLBO se reserva el derecho de corregir el MMR de cuentas que hayan obtenido puntos de forma fraudulenta.</li>
         <li>Los rangos son individuales y no transferibles.</li>
       </ul>
     ),
@@ -78,7 +78,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
       <ul>
         <li>Las fichas son moneda virtual dentro de la plataforma y no tienen valor en dinero real.</li>
         <li>No se realizan reembolsos de fichas una vez consumidas.</li>
-        <li>FUTS puede modificar el sistema de fichas con previo aviso a los usuarios.</li>
+        <li>FULLBO puede modificar el sistema de fichas con previo aviso a los usuarios.</li>
       </ul>
     ),
   },
@@ -86,10 +86,10 @@ export const TERMS_SECTIONS: LegalSection[] = [
     heading: '7. Suspensión y ban',
     body: (
       <ul>
-        <li>FUTS puede suspender o eliminar cuentas que violen estos términos, sin previo aviso en casos graves.</li>
+        <li>FULLBO puede suspender o eliminar cuentas que violen estos términos, sin previo aviso en casos graves.</li>
         <li>Los bans por múltiples cuentas, fraude de identidad o manipulación de resultados son permanentes.</li>
         <li>
-          Podés apelar un ban escribiendo a <a href="mailto:support@futs.app">support@futs.app</a> dentro de los 7 días de la
+          Podés apelar un ban escribiendo a <a href="mailto:soporte@fullbo.app">soporte@fullbo.app</a> dentro de los 7 días de la
           sanción.
         </li>
       </ul>
@@ -99,7 +99,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
     heading: '8. Propiedad intelectual',
     body: (
       <p>
-        Todo el contenido de la plataforma (diseño, código, marca FUTS, sistema de rangos) es propiedad de FUTS. No podés
+        Todo el contenido de la plataforma (diseño, código, marca FULLBO, sistema de rangos) es propiedad de FULLBO. No podés
         reproducirlo ni usarlo sin autorización escrita.
       </p>
     ),
@@ -108,7 +108,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
     heading: '9. Limitación de responsabilidad',
     body: (
       <p>
-        FUTS no es responsable de lesiones o incidentes ocurridos durante los partidos físicos. La plataforma conecta jugadores
+        FULLBO no es responsable de lesiones o incidentes ocurridos durante los partidos físicos. La plataforma conecta jugadores
         pero no organiza ni supervisa los encuentros presencialmente. Cada jugador es responsable de su seguridad.
       </p>
     ),

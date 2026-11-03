@@ -21,7 +21,7 @@ const STATS = [
   { val: '24', lbl: 'PJ' },
   { val: '18', lbl: 'V' },
   { val: '4', lbl: 'D' },
-  { val: '75%', lbl: 'W%' },
+  { val: '75%', lbl: 'V%' },
   { val: '2', lbl: 'E' },
   { val: '9', lbl: 'MVP' },
 ];

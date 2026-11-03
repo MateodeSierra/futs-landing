@@ -17,7 +17,7 @@ export default function LegalLayout({ title, updated, sections }: LegalLayoutPro
       <Navbar />
       <Container className="flex-1 py-14">
         <Badge>Legal</Badge>
-        <h1 className="mt-4 text-3xl font-black tracking-tight text-app-text sm:text-4xl">{title}</h1>
+        <h1 className="mt-4 font-display text-3xl uppercase text-app-text sm:text-4xl">{title}</h1>
         <p className="mt-2 text-[13px] text-app-muted">Última actualización: {updated}</p>
 
         <article className="prose-legal mt-8 max-w-none">

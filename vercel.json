@@ -1,9 +1,43 @@
 {
+  "redirects": [
+    {
+      "source": "/:path((?!\\.well-known/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "futs.app"
+        }
+      ],
+      "destination": "https://www.fullbo.app/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!\\.well-known/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.futs.app"
+        }
+      ],
+      "destination": "https://www.fullbo.app/:path",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/.well-known/apple-app-site-association",
-      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }

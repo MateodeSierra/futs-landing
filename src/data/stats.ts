@@ -1,6 +1,5 @@
 /**
- * Real system constants, not usage/growth metrics — the app has no public
- * launch yet (per futs-app roadmap: no store build), so counting up a fake
+ * Real system constants, not usage/growth metrics — counting up a fake
  * "10,000+ jugadores" would be dishonest. These are true regardless of how
  * many people have signed up.
  */

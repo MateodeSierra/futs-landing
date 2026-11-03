@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import Container from '../components/ui/Container';
-import FloatingStar from '../components/FloatingStar';
+import FloatingMark from '../components/FloatingMark';
 import { staggerContainer, useRevealVariants, viewportOnce } from '../lib/motion';
 import { ROADMAP } from '../data/roadmap';
 
@@ -9,8 +9,8 @@ export default function Roadmap() {
   const fadeUp = useRevealVariants();
 
   return (
-    <section className="relative overflow-hidden border-t border-app-border/60 py-16">
-      <FloatingStar size={100} color="#a4d618" opacity={0.35} className="left-[8%] top-[6%]" drift={150} />
+    <section className="relative overflow-hidden border-t border-app-border py-16">
+      <FloatingMark size={100} color="#00FE81" opacity={0.12} className="left-[8%] top-[6%]" drift={150} />
       <Container>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -19,7 +19,7 @@ export default function Roadmap() {
           transition={{ type: 'spring', stiffness: 120, damping: 18 }}
           className="flex items-center gap-2.5"
         >
-          <h2 className="text-base font-bold text-app-text">Novedades</h2>
+          <h2 className="pr-1 font-display text-lg text-app-text">Novedades</h2>
           <span className="rounded-full bg-app-accent/[0.15] px-2 py-0.5 text-[11px] font-bold text-app-accent">{ROADMAP.length}</span>
         </motion.div>
         <motion.div
@@ -43,7 +43,7 @@ export default function Roadmap() {
                   <h3 className="text-sm font-bold text-app-text">{item.title}</h3>
                   <span className="flex-shrink-0 text-[11px] text-app-muted">{item.status}</span>
                 </div>
-                <p className="mt-1 text-xs leading-relaxed text-app-muted">{item.description}</p>
+                <p className="mt-1 text-xs leading-relaxed text-app-secondary">{item.description}</p>
               </div>
             </motion.div>
           ))}

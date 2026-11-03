@@ -26,7 +26,7 @@ export default function PitchBackground({ scrollYProgress }: { scrollYProgress: 
       />
       <motion.div
         style={{ y: yNear }}
-        className="absolute -top-10 right-[10%] h-[320px] w-[320px] rounded-full bg-app-gold/[0.1] blur-[100px]"
+        className="absolute -top-10 right-[10%] h-[320px] w-[320px] rounded-full bg-white/[0.05] blur-[100px]"
       />
 
       {/* a single faint halfway-line arc hugging the bottom edge — kept low and
@@ -37,8 +37,8 @@ export default function PitchBackground({ scrollYProgress }: { scrollYProgress: 
         viewBox="0 0 900 200"
         preserveAspectRatio="xMidYMax meet"
       >
-        <line x1="0" y1="200" x2="900" y2="200" stroke="#F7FBEA" strokeWidth="1.5" />
-        <path d="M280 200 A170 170 0 0 1 620 200" fill="none" stroke="#F7FBEA" strokeWidth="1.5" />
+        <line x1="0" y1="200" x2="900" y2="200" stroke="#FFFFFF" strokeWidth="1.5" />
+        <path d="M280 200 A170 170 0 0 1 620 200" fill="none" stroke="#FFFFFF" strokeWidth="1.5" />
       </motion.svg>
 
       {/* vignette so text stays legible over the scene */}

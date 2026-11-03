@@ -27,6 +27,6 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Tu carta de jugador',
-    description: 'Una carta estilo FIFA que evoluciona con vos: rango, división y 6 stats en vivo (PJ, victorias, derrotas, W%, empates, MVP).',
+    description: 'Una carta estilo FIFA que evoluciona con vos: rango, división y 6 stats en vivo (PJ, victorias, derrotas, V%, empates, MVP).',
   },
 ];

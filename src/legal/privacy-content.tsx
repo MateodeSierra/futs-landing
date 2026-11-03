@@ -5,15 +5,15 @@ export interface LegalSection {
   body: ReactNode;
 }
 
-export const PRIVACY_UPDATED = '5 de septiembre de 2026';
+export const PRIVACY_UPDATED = '3 de noviembre de 2026';
 
 export const PRIVACY_SECTIONS: LegalSection[] = [
   {
     heading: '1. Responsable del tratamiento',
     body: (
       <p>
-        <strong>FUTS</strong> es el responsable del tratamiento de tus datos personales. Para cualquier consulta relacionada con
-        privacidad, podés contactarnos en <a href="mailto:support@futs.app">support@futs.app</a>.
+        <strong>FULLBO</strong> es el responsable del tratamiento de tus datos personales. Para cualquier consulta relacionada con
+        privacidad, podés contactarnos en <a href="mailto:soporte@fullbo.app">soporte@fullbo.app</a>.
       </p>
     ),
   },
@@ -173,7 +173,7 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
           </li>
         </ul>
         <p>
-          Para ejercer cualquiera de estos derechos, escribinos a <a href="mailto:support@futs.app">support@futs.app</a>.
+          Para ejercer cualquiera de estos derechos, escribinos a <a href="mailto:soporte@fullbo.app">soporte@fullbo.app</a>.
         </p>
       </>
     ),
@@ -192,7 +192,7 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
     heading: '9. Menores de edad',
     body: (
       <p>
-        FUTS no está dirigido a menores de 13 años. No recolectamos intencionalmente datos de menores. Si tomás conocimiento de
+        FULLBO no está dirigido a menores de 13 años. No recolectamos intencionalmente datos de menores. Si tomás conocimiento de
         que un menor nos ha proporcionado datos sin autorización, contactanos para eliminarlos.
       </p>
     ),

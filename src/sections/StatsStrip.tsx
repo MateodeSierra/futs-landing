@@ -8,7 +8,7 @@ export default function StatsStrip() {
   const fadeUp = useRevealVariants();
 
   return (
-    <section className="border-y border-app-border/60 py-14">
+    <section className="border-y border-app-border py-14">
       <Container>
         <motion.div
           variants={staggerContainer(0.1)}

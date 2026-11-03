@@ -27,7 +27,7 @@ export default function SectionHeading({ eyebrow, title, accentWord, subtitle, a
           {eyebrow}
         </motion.p>
       )}
-      <motion.h2 variants={fadeUp} className="text-3xl font-extrabold tracking-tight text-app-text sm:text-4xl">
+      <motion.h2 variants={fadeUp} className="font-display text-3xl uppercase text-app-text sm:text-4xl">
         {accentWord ? (
           <>
             {parts[0]}

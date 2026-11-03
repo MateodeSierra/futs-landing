@@ -1,13 +1,13 @@
 import type { LegalSection } from './privacy-content';
 
-export const DELETE_ACCOUNT_UPDATED = '29 de julio de 2026';
+export const DELETE_ACCOUNT_UPDATED = '3 de noviembre de 2026';
 
 export const DELETE_ACCOUNT_SECTIONS: LegalSection[] = [
   {
     heading: '1. Eliminar tu cuenta desde la app',
     body: (
       <>
-        <p>La forma más rápida de eliminar tu cuenta es directamente desde FUTS:</p>
+        <p>La forma más rápida de eliminar tu cuenta es directamente desde FULLBO:</p>
         <ul>
           <li>
             Abrí la app y entrá a tu <strong>Perfil</strong>.
@@ -25,7 +25,7 @@ export const DELETE_ACCOUNT_SECTIONS: LegalSection[] = [
     body: (
       <p>
         Si no podés acceder a la app (perdiste tu teléfono, no podés iniciar sesión, etc.), podés solicitar la eliminación de tu
-        cuenta escribiendo a <a href="mailto:support@futs.app">support@futs.app</a> desde el correo electrónico asociado a tu
+        cuenta escribiendo a <a href="mailto:soporte@fullbo.app">soporte@fullbo.app</a> desde el correo electrónico asociado a tu
         cuenta. Vamos a confirmar tu identidad y procesar la solicitud manualmente.
       </p>
     ),
