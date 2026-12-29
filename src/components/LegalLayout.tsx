@@ -15,9 +15,9 @@ export default function LegalLayout({ title, updated, sections }: LegalLayoutPro
   return (
     <div className="flex min-h-screen flex-col bg-app-bg">
       <Navbar />
-      <Container className="flex-1 py-14">
+      <Container size="text" className="flex-1 py-14">
         <Badge>Legal</Badge>
-        <h1 className="mt-4 font-display text-3xl uppercase text-app-text sm:text-4xl">{title}</h1>
+        <h1 className="mt-4 font-display text-4xl font-extrabold uppercase italic text-app-text sm:text-5xl">{title}</h1>
         <p className="mt-2 text-[13px] text-app-muted">Última actualización: {updated}</p>
 
         <article className="prose-legal mt-8 max-w-none">

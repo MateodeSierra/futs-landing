@@ -1,39 +1,30 @@
 import { Link } from 'react-router-dom';
-import Logo from '../components/Logo';
+import HeaderLogo from '../components/HeaderLogo';
 import Container from '../components/ui/Container';
+
+const LINK =
+  'rounded transition-colors hover:text-app-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent';
 
 export default function Footer() {
   return (
-    <footer className="border-t border-app-border bg-app-bg">
-      <Container className="flex flex-wrap items-center justify-between gap-4 py-8">
-        <Logo />
-        <p className="text-xs text-app-muted/60">© 2026 FULLBO. Uruguay.</p>
-        <div className="flex flex-wrap justify-center gap-5">
-          <Link
-            to="/privacy"
-            className="rounded text-[13px] text-app-muted transition-colors hover:text-app-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent"
-          >
+    <footer className="bg-app-banner text-[15px] text-app-secondary">
+      <Container className="flex flex-col items-start gap-5 py-9 xl:flex-row xl:items-center xl:justify-between">
+        <HeaderLogo className="h-5" />
+        <div className="flex flex-wrap gap-x-6 gap-y-2.5">
+          <Link to="/privacy" className={LINK}>
             Política de privacidad
           </Link>
-          <Link
-            to="/terms"
-            className="rounded text-[13px] text-app-muted transition-colors hover:text-app-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent"
-          >
+          <Link to="/terms" className={LINK}>
             Términos de uso
           </Link>
-          <Link
-            to="/delete-account"
-            className="rounded text-[13px] text-app-muted transition-colors hover:text-app-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent"
-          >
+          <Link to="/delete-account" className={LINK}>
             Eliminar cuenta
           </Link>
-          <a
-            href="mailto:soporte@fullbo.app"
-            className="rounded text-[13px] text-app-muted transition-colors hover:text-app-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent"
-          >
+          <a href="mailto:soporte@fullbo.app" className={LINK}>
             soporte@fullbo.app
           </a>
         </div>
+        <p>© 2026 FULLBO. Uruguay.</p>
       </Container>
     </footer>
   );

@@ -1,106 +1,54 @@
-import { useRef } from 'react';
-import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import Container from '../components/ui/Container';
-import Badge from '../components/ui/Badge';
-import Button from '../components/ui/Button';
-import PitchBackground from '../components/PitchBackground';
-import ScrollMarks from '../components/ScrollMarks';
-import HeroPlayerCard from '../components/HeroPlayerCard';
-import { AppleIcon, PlayIcon } from '../components/StoreIcons';
+import StoreButtons from '../components/StoreButtons';
 import { staggerContainer, useRevealVariants } from '../lib/motion';
-
-const APP_STORE_HREF = 'https://apps.apple.com/app/id6796116424';
-const PLAY_STORE_HREF = 'https://play.google.com/store/apps/details?id=app.futs';
+import playersPhoto from '../assets/hero-players.webp';
 
 /**
- * Full-viewport cinematic hero — copy + CTA alongside a showcase card built
- * from the real app's PlayerCard shape/colors. Content fades/scales out as
- * the user scrolls past it (useScroll tied to this section) so the
- * transition into the features feels continuous.
+ * From xl up the photo sits to the right of the copy, anchored so the players
+ * never run under it. Below that it goes on top and the title overlaps its fade.
  */
 export default function Hero() {
-  const ref = useRef<HTMLElement>(null);
-  const reduced = useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const fadeUp = useRevealVariants();
 
-  const opacity = useTransform(scrollYProgress, [0, 1], [1, reduced ? 1 : 0]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1, reduced ? 1 : 0.94]);
-  const y = useTransform(scrollYProgress, [0, 1], [0, reduced ? 0 : 40]);
-  // The card drifts up faster than the text as the page scrolls — a second
-  // parallax depth layer on top of PitchBackground's floodlights/lines.
-  const cardY = useTransform(scrollYProgress, [0, 1], [0, reduced ? 0 : -70]);
-
   return (
-    <section ref={ref} className="relative flex min-h-screen items-center overflow-hidden">
-      <PitchBackground scrollYProgress={scrollYProgress} />
-      <ScrollMarks containerRef={ref} />
+    <header className="relative overflow-hidden xl:bg-[#00261a]">
+      <img
+        src={playersPhoto}
+        alt=""
+        width={1600}
+        height={740}
+        fetchPriority="high"
+        className="absolute inset-x-0 top-0 h-[clamp(330px,56vw,480px)] w-full object-cover object-[58%_0] [mask-image:linear-gradient(#000_62%,transparent)] xl:inset-x-auto xl:right-[-195px] xl:h-full xl:w-auto xl:max-w-none xl:[mask-image:linear-gradient(90deg,transparent,#000_26%)]"
+      />
+      <div className="absolute inset-x-0 bottom-0 hidden h-[90px] bg-gradient-to-b from-transparent to-app-bg xl:block" />
 
-      <motion.div style={{ opacity, scale, y }} className="relative w-full xl:-mt-[32vh]">
-        <Container>
-          <motion.div
-            variants={staggerContainer(0.14)}
-            initial="hidden"
-            animate="visible"
-            className="flex w-full flex-col items-center gap-12 xl:flex-row xl:items-center xl:justify-between xl:gap-8"
-          >
-            <div className="flex max-w-2xl flex-col items-center text-center xl:items-start xl:text-left">
-              <motion.div variants={fadeUp}>
-                <Badge>Disponible en Uruguay</Badge>
-              </motion.div>
-              <motion.h1
-                variants={fadeUp}
-                className="mt-7 pr-2 font-display text-5xl uppercase leading-[1.05] text-app-text sm:text-7xl"
-              >
-                Fútbol <span className="text-app-accent">Rankeado</span>
-              </motion.h1>
-              <motion.p variants={fadeUp} className="mt-6 max-w-md text-base leading-relaxed text-app-secondary">
-                Jugá fútbol como nunca antes lo jugaste: competí por tu posición en el ranking, ganá premios y
-                demostrá tu nivel.
-              </motion.p>
-              <motion.div variants={fadeUp} className="mt-10 flex flex-col items-center gap-4">
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <Button href={APP_STORE_HREF} variant="primary" target="_blank" rel="noopener noreferrer">
-                    <AppleIcon />
-                    Descargar para iOS
-                  </Button>
-                  <Button href={PLAY_STORE_HREF} variant="primary" target="_blank" rel="noopener noreferrer">
-                    <PlayIcon />
-                    Descargar para Android
-                  </Button>
-                </div>
-                <a
-                  href="mailto:soporte@fullbo.app"
-                  className="rounded text-sm text-app-muted underline-offset-4 transition-colors hover:text-app-accent hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-app-accent"
-                >
-                  o escribinos directamente
-                </a>
-              </motion.div>
-            </div>
-
-            <motion.div
-              variants={fadeUp}
-              style={{ y: cardY }}
-              className="shrink-0"
-            >
-              <HeroPlayerCard />
-            </motion.div>
-          </motion.div>
-        </Container>
-      </motion.div>
-
-      {!reduced && (
+      <Container className="relative pb-14 pt-[clamp(262px,46vw,390px)] xl:flex xl:min-h-[610px] xl:items-center xl:pb-16 xl:pt-12">
         <motion.div
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 text-app-muted"
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-          aria-hidden="true"
+          variants={staggerContainer(0.12)}
+          initial="hidden"
+          animate="visible"
+          className="flex flex-col items-start"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M6 9l6 6 6-6" />
-          </svg>
+          <motion.h1
+            variants={fadeUp}
+            className="font-display text-[clamp(68px,21vw,120px)] font-extrabold uppercase italic leading-[0.86] text-app-text xl:text-[clamp(72px,8.2vw,120px)]"
+          >
+            Fútbol <span className="block text-app-accent">rankeado</span>
+          </motion.h1>
+          <motion.p
+            variants={fadeUp}
+            className="mb-6 mt-5 max-w-[440px] text-lg leading-relaxed text-[#e4e4e0] sm:text-xl sm:leading-relaxed xl:mb-8 xl:max-w-[400px] min-[1440px]:max-w-[440px]"
+          >
+            Jugá fútbol como nunca antes lo jugaste: competí por tu posición en el ranking, ganá premios y demostrá tu
+            nivel.
+          </motion.p>
+          <motion.div variants={fadeUp} className="w-full sm:w-auto">
+            <StoreButtons className="xl:max-[1439px]:flex-col" />
+            <p className="mt-4 text-center text-[15px] text-app-body sm:text-left">Disponible en Uruguay</p>
+          </motion.div>
         </motion.div>
-      )}
-    </section>
+      </Container>
+    </header>
   );
 }

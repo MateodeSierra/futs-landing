@@ -1,17 +1,17 @@
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
 
 interface ButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
-  variant?: 'primary' | 'secondary';
+  variant?: 'primary' | 'dark';
   children: ReactNode;
 }
 
+// The slanted clip-path would cut off an outline, so focus swaps the fill to white instead.
 const BASE =
-  'inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-[15px] font-bold transition-all duration-150 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-app-accent focus-visible:ring-offset-2 focus-visible:ring-offset-app-bg';
+  'slant inline-flex items-center justify-center gap-2.5 px-[22px] py-[18px] font-display text-[21px] font-bold leading-none transition-colors duration-150 focus-visible:bg-white focus-visible:text-app-bg focus-visible:outline-none';
 
 const VARIANTS = {
-  primary: 'bg-app-accent text-app-bg shadow-[0_1px_0_0_rgba(255,255,255,0.25)_inset,0_8px_20px_-6px_rgba(0,254,129,0.45)] hover:opacity-90 hover:-translate-y-0.5 hover:shadow-[0_1px_0_0_rgba(255,255,255,0.25)_inset,0_12px_28px_-6px_rgba(0,254,129,0.55)]',
-  secondary:
-    'bg-app-accent/[0.15] text-app-accent border border-app-accent/40 hover:bg-app-accent/[0.22] hover:-translate-y-0.5 font-semibold',
+  primary: 'bg-app-accent text-app-bg hover:bg-[#5cffb0]',
+  dark: 'bg-app-bg text-app-text hover:bg-black',
 };
 
 export default function Button({ variant = 'primary', className = '', children, ...rest }: ButtonProps) {

@@ -1,22 +1,29 @@
+import { useEffect } from 'react';
 import Navbar from '../sections/Navbar';
 import Hero from '../sections/Hero';
-import StatsStrip from '../sections/StatsStrip';
 import HowItWorks from '../sections/HowItWorks';
+import RanksSection from '../sections/RanksSection';
 import FeatureGrid from '../sections/FeatureGrid';
 import Roadmap from '../sections/Roadmap';
-import RanksSection from '../sections/RanksSection';
+import DownloadCta from '../sections/DownloadCta';
 import Footer from '../sections/Footer';
 
 export default function HomePage() {
+  // Coming from a legal page, the browser looks for the #section before React has rendered it.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   return (
     <div className="min-h-screen bg-app-bg">
       <Navbar />
       <Hero />
-      <StatsStrip />
       <HowItWorks />
+      <RanksSection />
       <FeatureGrid />
       <Roadmap />
-      <RanksSection />
+      <DownloadCta />
       <Footer />
     </div>
   );

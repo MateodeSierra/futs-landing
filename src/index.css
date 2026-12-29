@@ -1,31 +1,43 @@
 @font-face {
-  font-family: 'Fastup';
-  src: url('/fonts/Fastup-Regular.ttf') format('truetype');
+  font-family: 'Barlow';
+  src: url('/fonts/Barlow-400.woff2') format('woff2');
   font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Titillium Web';
-  src: url('/fonts/TitilliumWeb-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Titillium Web';
-  src: url('/fonts/TitilliumWeb-SemiBold.ttf') format('truetype');
+  font-family: 'Barlow';
+  src: url('/fonts/Barlow-600.woff2') format('woff2');
   font-weight: 600;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Titillium Web';
-  src: url('/fonts/TitilliumWeb-Bold.ttf') format('truetype');
+  font-family: 'Barlow';
+  src: url('/fonts/Barlow-700.woff2') format('woff2');
   font-weight: 700;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Titillium Web';
-  src: url('/fonts/TitilliumWeb-Black.ttf') format('truetype');
-  font-weight: 900;
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/BarlowCondensed-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/BarlowCondensed-800.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/BarlowCondensed-800-Italic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
   font-display: swap;
 }
 
@@ -36,6 +48,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* keeps section titles clear of the sticky navbar */
+    scroll-padding-top: 68px;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -47,5 +61,34 @@
   ::selection {
     background-color: rgba(0, 254, 129, 0.3);
     color: #ffffff;
+  }
+}
+
+@layer components {
+  /* The slanted button shape used across futs-app. */
+  .slant {
+    --cut: 14px;
+    clip-path: polygon(var(--cut) 0, 100% 0, calc(100% - var(--cut)) 100%, 0 100%);
+  }
+
+  .card-shine {
+    animation: card-shine 2.5s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-shine {
+      animation: none;
+    }
+  }
+}
+
+/* Same timing as futs-app's PlayerCard shimmer: 2050ms still, 450ms crossing. */
+@keyframes card-shine {
+  0%,
+  82% {
+    transform: none;
+  }
+  100% {
+    transform: translateX(550px);
   }
 }
