@@ -80,6 +80,11 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
         <ul>
           <li>Token de dispositivo para notificaciones push (Expo Notifications / FCM).</li>
           <li>Logs de acceso y errores de la aplicación.</li>
+          <li>
+            <strong>Reportes de fallas</strong> — cuando la app falla, recibimos qué error fue, en qué pantalla pasó, el modelo
+            del teléfono, la versión del sistema y de la app, y un número al azar que identifica la instalación. No incluyen tu
+            nombre, teléfono, correo, foto, mensajes ni tu usuario.
+          </li>
         </ul>
       </>
     ),
@@ -122,6 +127,10 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
           </li>
           <li>
             <strong>Railway</strong> (infraestructura del servidor backend).
+          </li>
+          <li>
+            <strong>Sentry</strong> (recepción de los reportes de fallas de la app, almacenados en la Unión Europea. No guardamos
+            tu dirección IP en esos reportes).
           </li>
         </ul>
         <p>Todos estos proveedores actúan como encargados del tratamiento bajo acuerdos de confidencialidad.</p>
