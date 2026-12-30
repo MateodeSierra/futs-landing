@@ -1,7 +1,7 @@
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
 
 interface ButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
-  variant?: 'primary' | 'dark';
+  variant?: 'primary' | 'dark' | 'surface';
   children: ReactNode;
 }
 
@@ -12,6 +12,7 @@ const BASE =
 const VARIANTS = {
   primary: 'bg-app-accent text-app-bg hover:bg-[#5cffb0]',
   dark: 'bg-app-bg text-app-text hover:bg-black',
+  surface: 'bg-app-surface text-app-text hover:bg-[#3a3a36]',
 };
 
 export default function Button({ variant = 'primary', className = '', children, ...rest }: ButtonProps) {
