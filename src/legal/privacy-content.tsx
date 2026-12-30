@@ -5,7 +5,7 @@ export interface LegalSection {
   body: ReactNode;
 }
 
-export const PRIVACY_UPDATED = '3 de noviembre de 2026';
+export const PRIVACY_UPDATED = '30 de diciembre de 2026';
 
 export const PRIVACY_SECTIONS: LegalSection[] = [
   {
@@ -32,6 +32,9 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
           </li>
           <li>
             <strong>Nombre de display</strong> — visible públicamente dentro de la app.
+          </li>
+          <li>
+            <strong>En qué partidos querés jugar</strong> (femeninos o masculinos) — para definir a qué partidos te podés anotar.
           </li>
         </ul>
         <h3>Verificación de identidad (datos de rostro)</h3>
