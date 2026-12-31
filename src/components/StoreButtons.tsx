@@ -3,7 +3,8 @@ import Button from './ui/Button';
 import { AppleIcon, PlayIcon } from './StoreIcons';
 import type { Platform } from '../lib/platform';
 
-const APP_STORE_HREF = 'https://apps.apple.com/app/id6796116424';
+// The app is only sold in Uruguay. Without the country, Apple opens the US store and shows "not found".
+const APP_STORE_HREF = 'https://apps.apple.com/uy/app/id6796116424';
 const PLAY_STORE_HREF = 'https://play.google.com/store/apps/details?id=app.futs';
 
 interface StoreButtonsProps {
